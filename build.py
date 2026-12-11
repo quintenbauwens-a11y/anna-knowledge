@@ -157,7 +157,8 @@ class FixtureSource:
     """Offline source: an exported multi-locale entry store (used for testing without the API key)."""
     FALLBACKS = {"en-IE": ["en-IE", "en"], "en-GB": ["en-GB", "en"], "en-US": ["en-US", "en"],
                  "it": ["it", "en"], "nl": ["nl", "en"], "nl-BE": ["nl-BE", "en"], "de-DE": ["de-DE", "en"],
-                 "fr-FR": ["fr-FR", "en"], "fr-BE": ["fr-BE", "en"], "es-ES": ["es-ES", "en"], "sv-SE": ["sv-SE", "en"]}
+                 "fr-FR": ["fr-FR", "en"], "fr-BE": ["fr-BE", "en"], "es-ES": ["es-ES", "en"], "sv-SE": ["sv-SE", "en"],
+                 "nl-AGNL": ["nl-AGNL", "nl", "en"], "nl-AGBE": ["nl-AGBE", "nl-AGNL", "nl", "en"]}
 
     def __init__(self, path):
         self.store = json.load(open(path, encoding="utf-8"))
@@ -601,6 +602,21 @@ BROWSER_HEADERS = {
     "Accept": "application/xml,text/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en;q=0.9",
 }
+# Second try with an honest bot name, so the web team can allow it in the firewall (helloprint.com returns 403 to GitHub).
+BOT_HEADERS = dict(BROWSER_HEADERS, **{"User-Agent": "anna-knowledge-bot/1.0 (+https://github.com/quintenbauwens-a11y/anna-knowledge)"})
+FALLBACK = None  # config/live_check_fallback.json, loaded on first use
+
+
+def live_fallback(url):
+    """Slugs known NOT to be live (from config/live_check_fallback.json), or None if there is no list for this url."""
+    global FALLBACK
+    if FALLBACK is None:
+        try:
+            FALLBACK = json.load(open(os.path.join(ROOT, "config", "live_check_fallback.json"), encoding="utf-8"))
+        except Exception:  # noqa
+            FALLBACK = {}
+    lst = (FALLBACK.get("not_live") or {}).get(url)
+    return (set(lst), FALLBACK.get("checked_on", "?")) if lst is not None else None
 
 
 def fetch_live_slugs(url, prefix):
@@ -617,7 +633,7 @@ def _download_live(url):
     err = None
     for attempt in range(3):
         try:
-            r = requests.get(url, timeout=60, headers=BROWSER_HEADERS)
+            r = requests.get(url, timeout=60, headers=BROWSER_HEADERS if attempt != 1 else BOT_HEADERS)
             r.raise_for_status()
             locs = re.findall(r"<loc>\s*([^<]+?)\s*</loc>", r.text)
             if not locs:
@@ -668,8 +684,17 @@ def main():
             # live check: only build categories that exist in the shop's own sitemap. A shop without its own category
             # sitemap (e.g. Connect) can point to another shop's sitemap via live_sitemap + live_sitemap_prefix.
             live = None
+            not_live = set()
             if not (a.fixture or a.no_live_check) and shop.get("live_sitemap"):
                 live = fetch_live_slugs(shop["live_sitemap"], shop.get("live_sitemap_prefix", shop["url_prefix"]))
+                fb = live_fallback(shop["live_sitemap"]) if live is None else None
+                if fb:
+                    not_live = fb[0]
+                    u = shop["live_sitemap"]
+                    if "fallback" not in LIVE_STATUS[u][0]:
+                        LIVE_STATUS[u] = (LIVE_STATUS[u][0].replace("built WITHOUT live check",
+                                          f"used the fallback list from {fb[1]} instead ({len(fb[0])} categories left out)"),
+                                          None)
             pages = src.category_pages(shop["locale"])
             seen, built = set(), []
             for p in sorted(pages, key=lambda x: x["id"]):
@@ -682,6 +707,8 @@ def main():
                     report.skipped_pages.append((shop["id"], slug, "noindex in Contentful")); continue
                 if live is not None and slug not in live:
                     report.skipped_pages.append((shop["id"], slug, "not in the live shop sitemap")); continue
+                if slug in not_live:
+                    report.skipped_pages.append((shop["id"], slug, "not live (fallback list)")); continue
                 if slug in seen:
                     report.skipped_pages.append((shop["id"], slug, "duplicate slug")); continue
                 seen.add(slug)

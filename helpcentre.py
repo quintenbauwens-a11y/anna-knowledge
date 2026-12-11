@@ -43,6 +43,8 @@ def load_config(root):
     cfg = json.load(open(os.path.join(root, "config", "helpcentre.json"), encoding="utf-8"))
     cfg["_ref"] = {lang: [re.compile(p, re.I) for p in ps] for lang, ps in cfg.get("referral_patterns", {}).items()}
     cfg["_clause"] = {lang: [re.compile(p, re.I) for p in ps] for lang, ps in cfg.get("referral_clauses", {}).items()}
+    cfg["_wrong"] = {lang: [re.compile(p, re.I) for p in ps] for lang, ps in cfg.get("wrong_sentences", {}).items()
+                     if not lang.startswith("_")}
     return cfg
 
 
@@ -63,6 +65,7 @@ class Renderer:
         self.lang = shop.get("lang", "en")
         self.ref = cfg["_ref"].get(self.lang, [])
         self.clause = cfg["_clause"].get(self.lang, [])
+        self.wrong = cfg.get("_wrong", {}).get(self.lang, [])
         self.removed = []  # sentences taken out (for the report)
 
     # ---- placeholders -------------------------------------------------------------------
@@ -125,6 +128,9 @@ class Renderer:
         keep = []
         for s in SENT_SPLIT.split(inner):
             txt = html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+            if txt and any(p.search(txt) for p in self.wrong):
+                self.removed.append("[wrong] " + txt)
+                continue
             if txt and any(p.search(txt) for p in self.ref) and not (self.cfg.get("referral_keep_if_digits") and re.search(r"\d", txt)):
                 # a lead-in question right before it ("Refund not arrived after 8 days?") goes too
                 if keep and html.unescape(re.sub(r"<[^>]+>", "", keep[-1])).strip().endswith("?"):
