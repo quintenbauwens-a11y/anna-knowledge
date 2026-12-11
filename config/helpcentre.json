@@ -683,5 +683,16 @@
  ],
  "_note_exclude_articles": "Per shop ('shops'): left out only where the covering policy is published AND attached to all of that shop's agents (checked 2026-11-06: IE = IE Endlabel + IE HubSpot email + IE New Stack; IT = IT Endlabel + IT HubSpot email). No 'shops' = all shops ('Anna is support' articles). Re-check when policies change.",
  "referral_keep_if_digits": true,
- "_note_referrals": "A sentence is only removed when it tells the customer to contact Helloprint (verb + us/our team). Sentences with a number (e.g. 'within 14 days') are kept. Every removed sentence is listed in the report."
+ "_note_referrals": "A sentence is only removed when it tells the customer to contact Helloprint (verb + us/our team). Sentences with a number (e.g. 'within 14 days') are kept. Every removed sentence is listed in the report.",
+ "wrong_sentences": {
+  "_note": "Sentences that are factually wrong for Anna (regex per language). The whole sentence is removed and listed in the report. Remove a pattern once Contentful is fixed.",
+  "en": [
+   "\\b(one|same|single)\\b[^.!?]*\\baccount\\b[^.!?]*\\b(every|all|any)\\b[^.!?]*\\bcountry sites?\\b",
+   "\\bon any Helloprint country site\\b"
+  ],
+  "it": [
+   "\\b(un solo|lo stesso|un unico|stesso)\\b[^.!?]*\\baccount\\b[^.!?]*\\btutti i siti\\b",
+   "\\bqualsiasi sito HelloPrint\\b"
+  ]
+ }
 }

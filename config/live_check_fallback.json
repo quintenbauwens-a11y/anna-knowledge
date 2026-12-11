@@ -1,0 +1,108 @@
+{
+ "_readme": "Fallback for the live check. helloprint.com blocks the GitHub build server (HTTP 403), so the build can't read the live category sitemaps. When that happens, these category slugs are left out because they were NOT in the live shop sitemap on 'checked_on'. New categories are still built. Refresh this list now and then (Claude can do it from a browser), or ask the web team to allow the user agent 'anna-knowledge-bot' so the real live check works again.",
+ "checked_on": "2026-12-11",
+ "not_live": {
+  "https://www.helloprint.com/en-ie/sitemap_collections_1.xml": [
+   "posterframes",
+   "standard-umbrella"
+  ],
+  "https://www.helloprint.com/it-it/sitemap_collections_1.xml": [
+   "all-bottles",
+   "ombrello-standard",
+   "prodotti-eco"
+  ],
+  "https://www.helloprint.com/es-es/sitemap_collections_1.xml": [
+   "all-bottles"
+  ],
+  "https://www.helloprint.com/nl-nl/sitemap_collections_1.xml": [
+   "accessoires-vlaggen",
+   "basic-sweaters",
+   "briefpapier-drukken",
+   "budget-hoodies",
+   "budget-sweaters",
+   "duurzame-hoodies",
+   "duurzame-sweaters",
+   "grote-stickers-bedrukken",
+   "industrie",
+   "premium-hoodies",
+   "premium-sweaters",
+   "sporttas-bedrukken"
+  ],
+  "https://www.helloprint.com/nl-be/sitemap_collections_1.xml": [
+   "accessoires-vlaggen",
+   "basic-sweaters",
+   "basic-t-shirts",
+   "briefpapier-drukken",
+   "budget-hoodies",
+   "budget-sweaters",
+   "duurzame-hoodies",
+   "duurzame-sweaters",
+   "grote-stickers-bedrukken",
+   "industrie",
+   "kids-hoodies",
+   "kids-sweaters",
+   "premium-hoodies",
+   "premium-sweaters",
+   "premium-t-shirts",
+   "strandtassen",
+   "sweaters-bedrukken"
+  ],
+  "https://www.helloprint.com/fr-be/sitemap_collections_1.xml": [
+   "impression-papier-en-tete",
+   "pulls-basiques",
+   "pulls-budget",
+   "pulls-ecologiques",
+   "pulls-premium",
+   "sweat-a-capuche-budget",
+   "sweats-a-capuche-ecologiques",
+   "sweats-a-capuches-premium"
+  ],
+  "https://www.helloprint.com/fr-fr/sitemap_collections_1.xml": [
+   "impression-papier-en-tete",
+   "pulls-basiques",
+   "pulls-budget",
+   "pulls-ecologiques",
+   "pulls-premium",
+   "sweat-a-capuche-budget",
+   "sweats-a-capuche-ecologiques",
+   "sweats-a-capuches-premium",
+   "tongs"
+  ],
+  "https://www.helloprint.com/de-de/sitemap_collections_1.xml": [
+   "basic-pullover",
+   "basictshirts",
+   "briefpapier-druck",
+   "budget-hoodies",
+   "budget-pullover",
+   "flipflops",
+   "industrie",
+   "kinder-hoodies",
+   "kinder-pullover",
+   "nachhaltige-hoodies",
+   "nachhaltige-pullover",
+   "premium-hoodies",
+   "premium-pullover",
+   "premiumtshirts",
+   "pullover"
+  ],
+  "https://www.helloprint.com/sv-se/sitemap_collections_1.xml": [
+   "all-bottles",
+   "tidskrifter"
+  ],
+  "https://www.helloprint.com/en-gb/sitemap_collections_1.xml": [
+   "basic-jumpers",
+   "basic-t-shirts",
+   "budget-hoodies",
+   "budget-jumpers",
+   "cups",
+   "flipflops",
+   "large-sticker-printing",
+   "letterhead-printing",
+   "premium-hoodies",
+   "premium-jumpers",
+   "sustainable-hoodies",
+   "sustainable-jumpers"
+  ],
+  "https://www.helloprint.com/en-us/sitemap_collections_1.xml": []
+ }
+}

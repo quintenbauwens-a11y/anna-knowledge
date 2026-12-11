@@ -710,6 +710,52 @@
     "url": "cs",
     "link_vars": {}
    }
+  },
+  {
+   "id": "allgifts-nl",
+   "enabled": true,
+   "name": "Allgifts Nederland",
+   "locale": "nl-AGNL",
+   "lang": "nl",
+   "url_prefix": "https://allgifts.nl",
+   "domains": [
+    "allgifts.nl"
+   ],
+   "live_sitemap": "https://allgifts.nl/sitemap.xml",
+   "template_vars": {
+    "shop_name": "Allgifts",
+    "shop_url": "allgifts.nl",
+    "country_code": "Nederland",
+    "country_name": "Nederland",
+    "shop_country": "Nederland",
+    "shop_phone": "038 76 01 900"
+   },
+   "products": true,
+   "products_include_noindex": true,
+   "products_respect_unavailable": false
+  },
+  {
+   "id": "allgifts-be",
+   "enabled": true,
+   "name": "Allgifts België",
+   "locale": "nl-AGBE",
+   "lang": "nl",
+   "url_prefix": "https://allgifts.be",
+   "domains": [
+    "allgifts.be"
+   ],
+   "live_sitemap": "https://allgifts.be/sitemap.xml",
+   "template_vars": {
+    "shop_name": "Allgifts",
+    "shop_url": "allgifts.be",
+    "country_code": "België",
+    "country_name": "België",
+    "shop_country": "België",
+    "shop_phone": "+32 (0)38 087149"
+   },
+   "products": true,
+   "products_include_noindex": true,
+   "products_respect_unavailable": false
   }
  ]
 }
