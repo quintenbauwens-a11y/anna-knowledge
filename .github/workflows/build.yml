@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 300
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy_try.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -57,5 +57,17 @@ jobs:
         with:
           path: _site
 
-      - id: deploy
+      # GitHub sometimes can't find the just-uploaded artifact ("No artifacts named github-pages").
+      # Wait a moment, try to publish, and if that fails wait 2 minutes and try once more.
+      - run: sleep 30
+
+      - id: deploy_try
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - if: steps.deploy_try.outcome == 'failure'
+        run: sleep 120
+
+      - id: deploy_retry
+        if: steps.deploy_try.outcome == 'failure'
         uses: actions/deploy-pages@v4
