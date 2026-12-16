@@ -693,6 +693,9 @@
   "it": [
    "\\b(un solo|lo stesso|un unico|stesso)\\b[^.!?]*\\baccount\\b[^.!?]*\\btutti i siti\\b",
    "\\bqualsiasi sito HelloPrint\\b"
+  ],
+  "es": [
+   "\\bcuenta\\b[^.!?]*\\btod[ao]s\\b[^.!?]*\\b(webs?|sitios?)\\b"
   ]
  }
 }

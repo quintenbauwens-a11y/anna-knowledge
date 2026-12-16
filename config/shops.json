@@ -139,8 +139,11 @@
     "locales": [
      "es-ES"
     ],
-    "url": "cs",
-    "link_vars": {}
+    "path": "centro-de-ayuda",
+    "link_vars": {
+     "my_account_url": "https://www.helloprint.com/es-es/mi-cuenta",
+     "order_page": "https://www.helloprint.com/es-es/mi-cuenta"
+    }
    }
   },
   {
