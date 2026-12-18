@@ -158,7 +158,8 @@ class FixtureSource:
     FALLBACKS = {"en-IE": ["en-IE", "en"], "en-GB": ["en-GB", "en"], "en-US": ["en-US", "en"],
                  "it": ["it", "en"], "nl": ["nl", "en"], "nl-BE": ["nl-BE", "en"], "de-DE": ["de-DE", "en"],
                  "fr-FR": ["fr-FR", "en"], "fr-BE": ["fr-BE", "en"], "es-ES": ["es-ES", "en"], "sv-SE": ["sv-SE", "en"],
-                 "nl-AGNL": ["nl-AGNL", "nl", "en"], "nl-AGBE": ["nl-AGBE", "nl-AGNL", "nl", "en"]}
+                 "nl-AGNL": ["nl-AGNL", "nl", "en"], "nl-AGBE": ["nl-AGBE", "nl-AGNL", "nl", "en"],
+                 "nl-DWM": ["nl-DWM", "nl", "en"]}
 
     def __init__(self, path):
         self.store = json.load(open(path, encoding="utf-8"))
