@@ -759,6 +759,29 @@
    "products": true,
    "products_include_noindex": true,
    "products_respect_unavailable": false
+  },
+  {
+   "id": "drukwerkmax-nl",
+   "enabled": true,
+   "name": "DrukwerkMAX",
+   "locale": "nl-DWM",
+   "lang": "nl",
+   "url_prefix": "https://www.drukwerkmax.nl",
+   "domains": [
+    "drukwerkmax.nl"
+   ],
+   "live_sitemap": "https://www.drukwerkmax.nl/sitemap.xml",
+   "template_vars": {
+    "shop_name": "DrukwerkMAX",
+    "shop_url": "www.drukwerkmax.nl",
+    "country_code": "Nederland",
+    "country_name": "Nederland",
+    "shop_country": "Nederland",
+    "shop_phone": "085 210 4000"
+   },
+   "products": true,
+   "products_include_noindex": true,
+   "products_respect_unavailable": false
   }
  ]
 }
