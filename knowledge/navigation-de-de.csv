@@ -1,0 +1,97 @@
+"title","source","content"
+"Website navigation: how to use these button names – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","This guide describes the Helloprint Germany website (https://www.helloprint.com/de-de) as it is on the new website. The button and page names in bold are the exact German texts the customer sees on screen. Always use these exact names and the links below when you explain where something is. Do not invent other button names. If something is not described here, explain it in your own words without naming a button.
+
+Customer accounts belong to one country site: an account made on https://www.helloprint.com/de-de only works there."
+"My account overview (Mein Konto) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto
+
+In **Mein Konto** the customer finds everything about their orders and account. The menu has these sections:
+- **Kontoübersicht**: what needs attention and recent orders – https://www.helloprint.com/de-de/mein-konto
+- **Bestellungen**: all orders and what they still need – https://www.helloprint.com/de-de/mein-konto/orders
+- **Rechnungen**: all invoices and credit notes, with PDF – https://www.helloprint.com/de-de/mein-konto/invoices
+- **Angebote**: all requested quotes and their status – https://www.helloprint.com/de-de/mein-konto/quotes
+- **Reklamationen**: all reported problems and their status – https://www.helloprint.com/de-de/mein-konto/complaints
+- **Gutscheine**: personal discount codes – https://www.helloprint.com/de-de/mein-konto/vouchers
+- **Meine Daten**: name, phone, email, company details and email preferences – https://www.helloprint.com/de-de/mein-konto/personal-details
+- **Adressen**: delivery and billing address book – https://www.helloprint.com/de-de/mein-konto/addresses
+
+The customer has to be signed in. If they are not, the site asks them to sign in first (see ""Signing in"")."
+"Orders page (Bestellungen): find an order and what you can do with it – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/orders
+
+**Bestellungen** lists every order, where it is and what it still needs from the customer. The customer can filter by status, sort by newest or oldest, and export the list with **Als CSV exportieren**.
+
+Open an order to see the status of each item, the digital proof and, when available, the tracking link. On the order page, depending on the status, the customer can:
+- **Druckdatei ersetzen**: upload a different file, as long as the proof is not approved yet. If we report a problem with the file, the button is **Ein neues Design hochladen**.
+- **Digitalen Druckabzug freigeben**: approve the digital proof so the order can go into production.
+- **Jetzt bezahlen**: pay an order that was placed with **Bezahlen per Link**.
+- **Lieferadresse ändern**: change the delivery address, if the button is shown.
+- **Bestellung stornieren** or **Artikel stornieren**: cancel the whole order or one item, as long as it is not in production.
+- **Nachbestellen**: order the same product again.
+
+Orders placed as a guest (without signing in) are not shown automatically. If the customer placed orders as a guest with the same email address, the Orders page shows a message with a button to add them to the account."
+"Invoices page (Rechnungen) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/invoices
+
+**Rechnungen** shows every invoice and credit note: what is open, what is paid, and the PDF to download. The customer can filter (for example open, paid, credit notes), sort, and export the list with **Als CSV exportieren**.
+
+With **Alle begleichen** the customer can select open invoices and pay them together with **Jetzt bezahlen**."
+"Quotes: request a quote and follow it up (Angebote) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Request a new quote: https://www.helloprint.com/de-de/angebot-anfordern (button **Angebot anfordern**)
+See existing quotes: https://www.helloprint.com/de-de/mein-konto/quotes
+
+A quote is for custom sizes, large volumes or products that are not on the website. On the quote form the customer describes what they are looking for, can add separate items, can attach up to 5 files (photos, PDF, DOCX or TXT, max 10 MB each) and fills in their details. Our team replies within 24 hours.
+
+In **Angebote** the customer sees every quote they requested, its status (for example quote ready, in your cart, accepted, expired) and the PDF."
+"Complaints page (Reklamationen) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/complaints
+
+**Reklamationen** shows every problem the customer reported about an order and where it stands, for example whether we need something from them, it is in progress, or it is resolved. The customer can open a case to see the latest status and our reply.
+
+To report a new problem, the customer can tell us in the chat or by email, with the order number and photos of the problem."
+"Vouchers page (Gutscheine) and using a discount code – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/vouchers
+
+**Gutscheine** shows the customer's personal discount codes (for example from us or after a complaint), with what they give, until when they are valid and whether they are available, used or expired.
+
+To use a code: open the cart (https://www.helloprint.com/de-de/cart) and enter it under **Gutscheincode hinzufügen**."
+"Personal details page (Meine Daten) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/personal-details
+
+In **Meine Daten** the customer can change:
+- name and phone number (button **Bearbeiten**)
+- email address: this is where order updates and sign-in codes are sent
+- company name and VAT number that appear on invoices
+- **Kommunikationseinstellungen**: for example **Marketing-E-Mails** (newsletter and offers). Order emails are always sent, whatever the customer chooses.
+
+Changes take effect immediately."
+"Addresses page (Adressen) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/mein-konto/addresses
+
+**Adressen** holds the customer's delivery and billing addresses. The checkout uses the same address book. Here the customer can set a default address, edit or delete one, or add one with **Neue Adresse hinzufügen**.
+
+At the checkout the customer can still choose a different address for one order.
+
+This page does not change the address of an order that is already placed. For that, open the order in **Bestellungen** and use **Lieferadresse ändern**."
+"Signing in (Anmelden): login code, no password – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/login
+
+The website uses sign-in codes instead of passwords:
+1. The customer enters their email address and clicks **Weiter**.
+2. We email a 6-digit code. The customer enters it to sign in.
+3. No code received? Check the spam folder or click **Neuen Code senden**. Wrong email address? Click **E-Mail-Adresse ändern**.
+
+If no account exists yet for that email address, the same steps create one.
+
+The customer can also sign in with Google, Microsoft, LinkedIn or Facebook (for example **Weiter mit Google**).
+
+There is no password to reset."
+"Order link for guest orders (no account or not signed in) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/de-de/orders/request-link
+
+Customers who ordered without signing in can open their order through the link in their order confirmation email. If that link no longer works, they can request a new one on this page: enter the order number (it is in the order confirmation email) and the email address used for the order, then click **Neuen Link senden**. If the details match an order, a new link is emailed.
+
+To see guest orders in the account later, the customer signs in with the same email address and adds them from the **Bestellungen** page."
+"Cart and checkout – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Cart: https://www.helloprint.com/de-de/cart
+
+1. In the cart the customer checks the products, can add a discount code under **Gutscheincode hinzufügen** and clicks **Zur Kasse**.
+2. The checkout asks for the customer's details, the billing address and the delivery address.
+3. On the payment step the customer chooses one of the payment methods shown, for example **Jetzt bezahlen**, **Bezahlen per Link** (pay later through an emailed link, the order goes into production only after payment) or **Kauf auf Rechnung** (only for eligible business accounts).
+
+A design can be added before checkout (for example with **Hochladen & Vorschau** on the product page, where available) or later: a product can be in the cart with **Nach der Bestellung hochladen**, and the file is then uploaded from the order in **Bestellungen**."
+"Help centre, contact and search (Hilfecenter) – Helloprint Germany (de-de)","Website navigation de-de – Anna-only (from HelloPrintV4)","Help centre: https://www.helloprint.com/de-de/hilfecenter
+Contact page: https://www.helloprint.com/de-de/hilfecenter/kontakt (**Fragen Sie unsere Druckexperten**: chat or email)
+
+The help centre has articles about ordering, design, payment, delivery and more. On the contact page the customer can start a chat or send an email.
+
+To find a product, the customer can use **Suchen** at the top of every page."

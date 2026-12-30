@@ -1,0 +1,141 @@
+"title","source","content"
+"ONE guidance (website guide): how to use these button names – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","This guide describes the Helloprint Italy website (https://www.helloprint.com/it-it) as it is on the new website. The button and page names in bold are the exact Italian texts the customer sees on screen. Always use these exact names and the links below when you explain where something is. Do not invent other button names. If something is not described here, explain it in your own words without naming a button.
+
+Customer accounts belong to one country site: an account made on https://www.helloprint.com/it-it only works there."
+"My account overview (Il mio account) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account
+
+In **Il mio account** the customer finds everything about their orders and account. The menu has these sections:
+- **Panoramica dell'account**: what needs attention and recent orders – https://www.helloprint.com/it-it/mio-account
+- **Ordini**: all orders and what they still need – https://www.helloprint.com/it-it/mio-account/orders
+- **Fatture**: all invoices and credit notes, with PDF – https://www.helloprint.com/it-it/mio-account/invoices
+- **Preventivi**: all requested quotes and their status – https://www.helloprint.com/it-it/mio-account/quotes
+- **Reclami**: all reported problems and their status – https://www.helloprint.com/it-it/mio-account/complaints
+- **Buoni**: personal discount codes – https://www.helloprint.com/it-it/mio-account/vouchers
+- **Dati personali**: name, phone, email, company details and email preferences – https://www.helloprint.com/it-it/mio-account/personal-details
+- **Indirizzi**: delivery and billing address book – https://www.helloprint.com/it-it/mio-account/addresses
+
+The customer has to be signed in. If they are not, the site asks them to sign in first (see ""Signing in"")."
+"Orders page (Ordini): find an order and what you can do with it – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/orders
+
+**Ordini** lists every order, where it is and what it still needs from the customer. The customer can filter by status (Tutti · Da fare · In corso · Consegnati · Reclamo · Preventivo · Annullati), sort by newest or oldest, and export the list with **Esporta CSV**.
+
+Open an order to see the status of each item, the digital proof and, when available, the tracking link. On the order page, depending on the status, the customer can:
+- **Sostituisci il file grafico**: upload a different file, as long as the proof is not approved yet. If we report a problem with the file, the button is **Carica un nuovo design**.
+- **Approva la bozza**: approve the digital proof so the order can go into production.
+- **Paga ora**: pay an order that was placed with **Pagamento con link**.
+- **Cambia indirizzo di consegna**: change the delivery address, if the button is shown.
+- **Annulla ordine** or **Annulla articolo**: cancel the whole order or one item, as long as it is not in production.
+- **Riordina**: order the same product again.
+
+Orders placed as a guest (without signing in) are not shown automatically. If the customer placed orders as a guest with the same email address, the Orders page shows a message with the button **Aggiungi i miei ordini** to add them to the account."
+"Invoices page (Fatture) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/invoices
+
+**Fatture** shows every invoice and credit note: what is open, what is paid, and the PDF to download. The customer can filter (for example open, paid, credit notes), sort, and export the list with **Esporta CSV**.
+
+With **Salda tutto** the customer can select open invoices and pay them together with **Paga ora**."
+"Quotes: request a quote and follow it up (Preventivi) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Request a new quote: https://www.helloprint.com/it-it/richiedi-un-preventivo (button **Richiedi un preventivo**)
+See existing quotes: https://www.helloprint.com/it-it/mio-account/quotes
+
+A quote is for custom sizes, large volumes or products that are not on the website. On the quote form the customer describes what they are looking for, can add separate items, can attach up to 5 files (photos, PDF, DOCX or TXT, max 10 MB each) and fills in their details. Our team replies within 24 hours.
+
+In **Preventivi** the customer sees every quote they requested, its status (for example quote ready, in your cart, accepted, expired) and the PDF."
+"Complaints page (Reclami) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/complaints
+
+**Reclami** shows every problem the customer reported about an order and where it stands. The filters are: Tutti · Richiede la tua azione · In corso · Risolti. The customer can open a case to see the latest status and our reply. See also ""Complaint steps and outcomes"".
+
+To report a new problem, the customer can tell us in the chat or by email, with the order number and photos of the problem."
+"Vouchers page (Buoni) and using a discount code – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/vouchers
+
+**Buoni** shows the customer's personal discount codes (for example from us or after a complaint), with what they give, until when they are valid and whether they are available, used or expired.
+
+To use a code: open the cart (https://www.helloprint.com/it-it/cart) and enter it under **Aggiungi codice sconto**."
+"Personal details page (Dati personali) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/personal-details
+
+In **Dati personali** the customer can change:
+- name and phone number (button **Modifica**)
+- email address: this is where order updates and sign-in codes are sent
+- company name and VAT number that appear on invoices
+- **Preferenze di comunicazione**: for example **Email di marketing** (newsletter and offers). Order emails are always sent, whatever the customer chooses.
+
+Changes take effect immediately."
+"Addresses page (Indirizzi) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/mio-account/addresses
+
+**Indirizzi** holds the customer's delivery and billing addresses. The checkout uses the same address book. Here the customer can set a default address, edit or delete one, or add one with **Aggiungi nuovo indirizzo**.
+
+At the checkout the customer can still choose a different address for one order.
+
+This page does not change the address of an order that is already placed. For that, open the order in **Ordini** and use **Cambia indirizzo di consegna**."
+"Signing in (Accedi): login code, no password – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/login
+
+The website uses sign-in codes instead of passwords:
+1. The customer enters their email address and clicks **Continua**.
+2. We email a 6-digit code. The customer enters it to sign in.
+3. No code received? Check the spam folder or click **Invia un nuovo codice**. Wrong email address? Click **Modifica l'indirizzo email**.
+
+If no account exists yet for that email address, the same steps create one.
+
+The customer can also sign in with Google, Microsoft, LinkedIn or Facebook (for example **Continua con Google**).
+
+There is no password to reset."
+"Order link for guest orders (no account or not signed in) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/it-it/orders/request-link
+
+Customers who ordered without signing in can open their order through the link in their order confirmation email. If that link no longer works, they can request a new one on this page: enter the order number (it is in the order confirmation email) and the email address used for the order, then click **Inviami un nuovo link**. If the details match an order, a new link is emailed.
+
+To see guest orders in the account later, the customer signs in with the same email address and clicks **Aggiungi i miei ordini** on the **Ordini** page."
+"Cart and checkout – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Cart: https://www.helloprint.com/it-it/cart
+
+1. In the cart the customer checks the products, can add a discount code under **Aggiungi codice sconto** and clicks **Vai al checkout**.
+2. The checkout asks for the customer's details, the billing address and the delivery address.
+3. On the payment step the customer chooses one of the payment methods shown, for example **Paga ora**, **Pagamento con link** (pay later through an emailed link, the order goes into production only after payment) or **Pagamento su fattura** (only for eligible business accounts).
+
+A design can be added before checkout (for example with **Carica e visualizza l'anteprima** on the product page, where available) or later: a product can be in the cart with **Carica dopo il checkout**, and the file is then uploaded from the order in **Ordini**."
+"Help centre, contact and search (Centro assistenza) – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","Help centre: https://www.helloprint.com/it-it/centro-assistenza
+Contact page: https://www.helloprint.com/it-it/centro-assistenza/contatti (**Chiedi ai nostri esperti di stampa**: chat or email)
+
+The help centre has articles about ordering, design, payment, delivery and more. On the contact page the customer can start a chat or send an email.
+
+To find a product, the customer can use **Cerca** at the top of every page."
+"Order status: what each status on an order means – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","On the order page (https://www.helloprint.com/it-it/mio-account/orders, open the order) every item shows a progress tracker: Grafica · Bozza · Stampa · Consegna. Each item also shows a title or status with a short explanation:
+
+- **Carica il tuo design** – we need the design to start. Button: **Carica il design**.
+- **Stiamo controllando il tuo file** – we check every file for free and send a proof.
+- **La tua bozza è pronta** – the customer checks the proof and approves it, or uploads a new design on the proof page. Button: **Controlla la bozza**.
+- **È necessaria una piccola correzione** – there is an issue with the file; the customer uploads a corrected file. Button: **Carica un nuovo file**.
+- **Azione richiesta** – the customer needs to do something (upload, approve or fix).
+- **In preparazione** / **In elaborazione** – our team is on it, the customer does not need to do anything.
+- **Bozza approvata** – we print it next, exactly as the customer saw it.
+- **La stampa è iniziata** / **In produzione** – it is being printed and ships as soon as it is ready.
+- **Pagamento in scadenza** – the order still needs to be paid; production starts after payment.
+- **In arrivo** – shipped. Button: **Traccia il pacco**.
+- **In ritardo** or **Problema con la consegna** – the delivery is late or has a problem.
+- **In sospeso** – the item is on hold; we are working on it.
+- **Consegnato il {date}** – delivered.
+- **Annullato** – stopped before printing.
+
+If a complaint is open for an item, the order page shows it with the button **Visualizza il reclamo**."
+"Digital proof: checking, approving or uploading a new design – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","When the proof is ready, the order shows **La tua bozza è pronta** and the button **Controlla la bozza**. On the **Bozza digitale** page the customer can:
+
+1. **Approve:** click **Approva** and confirm with **Sì, approva**. After approval the file goes to production and can no longer be changed.
+2. **Upload a new design instead:** open **Carica nuovo design**, choose the new print-ready file(s) and click **Invia nuovo design**. Accepted files: PDF, AI, EPS, PSD, TIFF, PNG, JPG · fino a 500 MB. Uploading a new design restarts the file check, and a new proof follows.
+   - The optional field **Nota per il nostro team di supporto — non verrà inviata alla stamperia** is only for our team; it does not reach the printer.
+3. **Download original** (**Scarica l'originale**): download the file that was uploaded.
+
+If the customer used **Carica e visualizza l'anteprima** on the product page and approved the preview there, they normally do not get a separate proof to approve."
+"Complaint steps and outcomes – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","A complaint follows these steps, shown as a tracker on the complaint in **Reclami** (https://www.helloprint.com/it-it/mio-account/complaints):
+Reclamo inviato · Esaminato dal nostro team · In attesa delle tue foto · Foto ricevute · Valutazione · Risoluzione
+
+Not every complaint needs every step (for example, photos are only asked for when needed). When the complaint is finished, the outcome is one of: a reprint of the affected items, a refund, a discount code (it then appears in **Buoni**), or the case is closed with an explanation.
+
+On the order page, an item with a complaint shows the complaint and the button **Visualizza il reclamo**."
+"Payment methods and paying an order later – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","The payment page shows the payment methods available for that order and account. The website can show: Carta di pagamento, Apple Pay, Google Pay, PayPal, Klarna, Fattura, Bonifico bancario, Link per il pagamento. Not every method is shown for every order or customer; **Pagamento su fattura** is only for eligible business accounts.
+
+- **Paga ora**: pay straight away; the order is paid when the payment is approved.
+- **Pagamento con link**: place the order now and pay later through the link we email (it can be forwarded to a colleague). Production starts only after payment.
+- An unpaid order shows **Pagamento in scadenza**. The customer can pay from the order page with **Paga ora**, or pay several open invoices together from **Fatture** with **Salda tutto**."
+"Uploading a design without preview, file types and size – Helloprint Italy (it-it)","ONE guidance it-it – Anna-only (from HelloPrintV4)","On the product page the customer can upload their print-ready file in the **Carica il tuo design** box. Accepted files: PDF, AI, EPS, PSD, TIFF, PNG, JPG, DOC, DOCX, XLS, XLSX, PPT, PPTX · fino a 500 MB. Front and back can be uploaded separately where the product has two sides.
+
+- **Carica il design ora**: upload the file before ordering.
+- **Procedi al checkout, carica più tardi**: order first and upload later from the order in **Ordini** (button **Carica il design**). Upload before the deadline shown, so the delivery date stays the same.
+- **Controlleremo il tuo file prima della stampa**: every file is checked before printing, and the customer gets a digital proof (unless they approved a preview with **Carica e visualizza l'anteprima**).
+
+Replacing a file after ordering: open the order and use **Sostituisci il file grafico** as long as the proof is not approved yet."

@@ -1,0 +1,141 @@
+"title","source","content"
+"ONE guidance (website guide): how to use these button names – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","This guide describes the Helloprint Ireland website (https://www.helloprint.com/en-ie) as it is on the new website. The button and page names in bold are the exact English texts the customer sees on screen. Always use these exact names and the links below when you explain where something is. Do not invent other button names. If something is not described here, explain it in your own words without naming a button.
+
+Customer accounts belong to one country site: an account made on https://www.helloprint.com/en-ie only works there."
+"My account overview (My account) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account
+
+In **My account** the customer finds everything about their orders and account. The menu has these sections:
+- **Account Overview**: what needs attention and recent orders – https://www.helloprint.com/en-ie/my-account
+- **Orders**: all orders and what they still need – https://www.helloprint.com/en-ie/my-account/orders
+- **Invoices**: all invoices and credit notes, with PDF – https://www.helloprint.com/en-ie/my-account/invoices
+- **Quotes**: all requested quotes and their status – https://www.helloprint.com/en-ie/my-account/quotes
+- **Complaints**: all reported problems and their status – https://www.helloprint.com/en-ie/my-account/complaints
+- **Vouchers**: personal discount codes – https://www.helloprint.com/en-ie/my-account/vouchers
+- **Personal Details**: name, phone, email, company details and email preferences – https://www.helloprint.com/en-ie/my-account/personal-details
+- **Addresses**: delivery and billing address book – https://www.helloprint.com/en-ie/my-account/addresses
+
+The customer has to be signed in. If they are not, the site asks them to sign in first (see ""Signing in"")."
+"Orders page (Orders): find an order and what you can do with it – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/orders
+
+**Orders** lists every order, where it is and what it still needs from the customer. The customer can filter by status (All · To do · In progress · Delivered · Complaint · Quote · Cancelled), sort by newest or oldest, and export the list with **Export CSV**.
+
+Open an order to see the status of each item, the digital proof and, when available, the tracking link. On the order page, depending on the status, the customer can:
+- **Replace artwork**: upload a different file, as long as the proof is not approved yet. If we report a problem with the file, the button is **Upload a new design**.
+- **Approve proof**: approve the digital proof so the order can go into production.
+- **Pay now**: pay an order that was placed with **Pay by Link**.
+- **Change delivery address**: change the delivery address, if the button is shown.
+- **Cancel Order** or **Cancel item**: cancel the whole order or one item, as long as it is not in production.
+- **Reorder**: order the same product again.
+
+Orders placed as a guest (without signing in) are not shown automatically. If the customer placed orders as a guest with the same email address, the Orders page shows a message with the button **Add my orders** to add them to the account."
+"Invoices page (Invoices) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/invoices
+
+**Invoices** shows every invoice and credit note: what is open, what is paid, and the PDF to download. The customer can filter (for example open, paid, credit notes), sort, and export the list with **Export CSV**.
+
+With **Settle all** the customer can select open invoices and pay them together with **Pay now**."
+"Quotes: request a quote and follow it up (Quotes) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Request a new quote: https://www.helloprint.com/en-ie/request-a-quote (button **Request a quote**)
+See existing quotes: https://www.helloprint.com/en-ie/my-account/quotes
+
+A quote is for custom sizes, large volumes or products that are not on the website. On the quote form the customer describes what they are looking for, can add separate items, can attach up to 5 files (photos, PDF, DOCX or TXT, max 10 MB each) and fills in their details. Our team replies within 24 hours.
+
+In **Quotes** the customer sees every quote they requested, its status (for example quote ready, in your cart, accepted, expired) and the PDF."
+"Complaints page (Complaints) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/complaints
+
+**Complaints** shows every problem the customer reported about an order and where it stands. The filters are: All · Needs you · In progress · Resolved. The customer can open a case to see the latest status and our reply. See also ""Complaint steps and outcomes"".
+
+To report a new problem, the customer can tell us in the chat or by email, with the order number and photos of the problem."
+"Vouchers page (Vouchers) and using a discount code – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/vouchers
+
+**Vouchers** shows the customer's personal discount codes (for example from us or after a complaint), with what they give, until when they are valid and whether they are available, used or expired.
+
+To use a code: open the cart (https://www.helloprint.com/en-ie/cart) and enter it under **Add discount code**."
+"Personal details page (Personal Details) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/personal-details
+
+In **Personal Details** the customer can change:
+- name and phone number (button **Edit**)
+- email address: this is where order updates and sign-in codes are sent
+- company name and VAT number that appear on invoices
+- **Communication preferences**: for example **Marketing emails** (newsletter and offers). Order emails are always sent, whatever the customer chooses.
+
+Changes take effect immediately."
+"Addresses page (Addresses) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/my-account/addresses
+
+**Addresses** holds the customer's delivery and billing addresses. The checkout uses the same address book. Here the customer can set a default address, edit or delete one, or add one with **Add new address**.
+
+At the checkout the customer can still choose a different address for one order.
+
+This page does not change the address of an order that is already placed. For that, open the order in **Orders** and use **Change delivery address**."
+"Signing in (Login): login code, no password – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/login
+
+The website uses sign-in codes instead of passwords:
+1. The customer enters their email address and clicks **Continue**.
+2. We email a 6-digit code. The customer enters it to sign in.
+3. No code received? Check the spam folder or click **Send a new code**. Wrong email address? Click **Change email address**.
+
+If no account exists yet for that email address, the same steps create one.
+
+The customer can also sign in with Google, Microsoft, LinkedIn or Facebook (for example **Continue with Google**).
+
+There is no password to reset."
+"Order link for guest orders (no account or not signed in) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/en-ie/orders/request-link
+
+Customers who ordered without signing in can open their order through the link in their order confirmation email. If that link no longer works, they can request a new one on this page: enter the order number (it is in the order confirmation email) and the email address used for the order, then click **Send me a new link**. If the details match an order, a new link is emailed.
+
+To see guest orders in the account later, the customer signs in with the same email address and clicks **Add my orders** on the **Orders** page."
+"Cart and checkout – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Cart: https://www.helloprint.com/en-ie/cart
+
+1. In the cart the customer checks the products, can add a discount code under **Add discount code** and clicks **Proceed to Checkout**.
+2. The checkout asks for the customer's details, the billing address and the delivery address.
+3. On the payment step the customer chooses one of the payment methods shown, for example **Pay now**, **Pay by Link** (pay later through an emailed link, the order goes into production only after payment) or **Pay by Invoice** (only for eligible business accounts).
+
+A design can be added before checkout (for example with **Upload & preview** on the product page, where available) or later: a product can be in the cart with **Upload after checkout**, and the file is then uploaded from the order in **Orders**."
+"Help centre, contact and search (Help Centre) – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","Help centre: https://www.helloprint.com/en-ie/help-centre
+Contact page: https://www.helloprint.com/en-ie/help-centre/contact (**Ask our print experts**: chat or email)
+
+The help centre has articles about ordering, design, payment, delivery and more. On the contact page the customer can start a chat or send an email.
+
+To find a product, the customer can use **Search** at the top of every page."
+"Order status: what each status on an order means – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","On the order page (https://www.helloprint.com/en-ie/my-account/orders, open the order) every item shows a progress tracker: Artwork · Proof · Printing · Delivery. Each item also shows a title or status with a short explanation:
+
+- **Upload your design** – we need the design to start. Button: **Upload design**.
+- **We’re checking your file** – we check every file for free and send a proof.
+- **Your proof is ready** – the customer checks the proof and approves it, or uploads a new design on the proof page. Button: **Review proof**.
+- **Small fix needed** – there is an issue with the file; the customer uploads a corrected file. Button: **Upload new file**.
+- **Action needed** – the customer needs to do something (upload, approve or fix).
+- **In preparation** / **Processing** – our team is on it, the customer does not need to do anything.
+- **Proof approved** – we print it next, exactly as the customer saw it.
+- **Printing has started** / **In production** – it is being printed and ships as soon as it is ready.
+- **Payment due** – the order still needs to be paid; production starts after payment.
+- **On its way** – shipped. Button: **Track parcel**.
+- **Delayed** or **Delivery issue** – the delivery is late or has a problem.
+- **On hold** – the item is on hold; we are working on it.
+- **Delivered {date}** – delivered.
+- **Cancelled** – stopped before printing.
+
+If a complaint is open for an item, the order page shows it with the button **View complaint**."
+"Digital proof: checking, approving or uploading a new design – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","When the proof is ready, the order shows **Your proof is ready** and the button **Review proof**. On the **Digital proof** page the customer can:
+
+1. **Approve:** click **Approve** and confirm with **Yes, approve**. After approval the file goes to production and can no longer be changed.
+2. **Upload a new design instead:** open **Upload new design**, choose the new print-ready file(s) and click **Submit new design**. Accepted files: PDF, AI, EPS, PSD, TIFF, PNG, JPG · up to 500MB. Uploading a new design restarts the file check, and a new proof follows.
+   - The optional field **Note for our support team — will not reach the printer** is only for our team; it does not reach the printer.
+3. **Download original** (**Download original**): download the file that was uploaded.
+
+If the customer used **Upload & preview** on the product page and approved the preview there, they normally do not get a separate proof to approve."
+"Complaint steps and outcomes – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","A complaint follows these steps, shown as a tracker on the complaint in **Complaints** (https://www.helloprint.com/en-ie/my-account/complaints):
+Complaint submitted · Reviewed by our team · Waiting for your photos · Photos received · Assessment · Resolution
+
+Not every complaint needs every step (for example, photos are only asked for when needed). When the complaint is finished, the outcome is one of: a reprint of the affected items, a refund, a discount code (it then appears in **Vouchers**), or the case is closed with an explanation.
+
+On the order page, an item with a complaint shows the complaint and the button **View complaint**."
+"Payment methods and paying an order later – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","The payment page shows the payment methods available for that order and account. The website can show: Payment card, Apple Pay, Google Pay, PayPal, Klarna, Invoice, Bank transfer, Payment link. Not every method is shown for every order or customer; **Pay by Invoice** is only for eligible business accounts.
+
+- **Pay now**: pay straight away; the order is paid when the payment is approved.
+- **Pay by Link**: place the order now and pay later through the link we email (it can be forwarded to a colleague). Production starts only after payment.
+- An unpaid order shows **Payment due**. The customer can pay from the order page with **Pay now**, or pay several open invoices together from **Invoices** with **Settle all**."
+"Uploading a design without preview, file types and size – Helloprint Ireland (en-ie)","ONE guidance en-ie – Anna-only (from HelloPrintV4)","On the product page the customer can upload their print-ready file in the **Upload design** box. Accepted files: PDF, AI, EPS, PSD, TIFF, PNG, JPG, DOC, DOCX, XLS, XLSX, PPT, PPTX · up to 500MB. Front and back can be uploaded separately where the product has two sides.
+
+- **Upload design now**: upload the file before ordering.
+- **Continue to checkout, upload later**: order first and upload later from the order in **Orders** (button **Upload design**). Upload before the deadline shown, so the delivery date stays the same.
+- **We'll check your file before printing**: every file is checked before printing, and the customer gets a digital proof (unless they approved a preview with **Upload & preview**).
+
+Replacing a file after ordering: open the order and use **Replace artwork** as long as the proof is not approved yet."

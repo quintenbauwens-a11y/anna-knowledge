@@ -1,0 +1,97 @@
+"title","source","content"
+"Website navigation: how to use these button names – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","This guide describes the Helloprint Spain website (https://www.helloprint.com/es-es) as it is on the new website. The button and page names in bold are the exact Spanish texts the customer sees on screen. Always use these exact names and the links below when you explain where something is. Do not invent other button names. If something is not described here, explain it in your own words without naming a button.
+
+Customer accounts belong to one country site: an account made on https://www.helloprint.com/es-es only works there."
+"My account overview (Mi cuenta) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta
+
+In **Mi cuenta** the customer finds everything about their orders and account. The menu has these sections:
+- **Resumen de la cuenta**: what needs attention and recent orders – https://www.helloprint.com/es-es/mi-cuenta
+- **Pedidos**: all orders and what they still need – https://www.helloprint.com/es-es/mi-cuenta/orders
+- **Facturas**: all invoices and credit notes, with PDF – https://www.helloprint.com/es-es/mi-cuenta/invoices
+- **Presupuestos**: all requested quotes and their status – https://www.helloprint.com/es-es/mi-cuenta/quotes
+- **Reclamaciones**: all reported problems and their status – https://www.helloprint.com/es-es/mi-cuenta/complaints
+- **Vales**: personal discount codes – https://www.helloprint.com/es-es/mi-cuenta/vouchers
+- **Mis datos**: name, phone, email, company details and email preferences – https://www.helloprint.com/es-es/mi-cuenta/personal-details
+- **Direcciones**: delivery and billing address book – https://www.helloprint.com/es-es/mi-cuenta/addresses
+
+The customer has to be signed in. If they are not, the site asks them to sign in first (see ""Signing in"")."
+"Orders page (Pedidos): find an order and what you can do with it – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/orders
+
+**Pedidos** lists every order, where it is and what it still needs from the customer. The customer can filter by status, sort by newest or oldest, and export the list with **Exportar CSV**.
+
+Open an order to see the status of each item, the digital proof and, when available, the tracking link. On the order page, depending on the status, the customer can:
+- **Sustituir diseño**: upload a different file, as long as the proof is not approved yet. If we report a problem with the file, the button is **Subir un diseño nuevo**.
+- **Aprobar la prueba**: approve the digital proof so the order can go into production.
+- **Pagar ahora**: pay an order that was placed with **Pago por enlace**.
+- **Cambiar dirección de entrega**: change the delivery address, if the button is shown.
+- **Cancelar pedido** or **Cancelar artículo**: cancel the whole order or one item, as long as it is not in production.
+- **Volver a pedir**: order the same product again.
+
+Orders placed as a guest (without signing in) are not shown automatically. If the customer placed orders as a guest with the same email address, the Orders page shows a message with a button to add them to the account."
+"Invoices page (Facturas) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/invoices
+
+**Facturas** shows every invoice and credit note: what is open, what is paid, and the PDF to download. The customer can filter (for example open, paid, credit notes), sort, and export the list with **Exportar CSV**.
+
+With **Liquidar todo** the customer can select open invoices and pay them together with **Pagar ahora**."
+"Quotes: request a quote and follow it up (Presupuestos) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Request a new quote: https://www.helloprint.com/es-es/solicitar-presupuesto (button **Solicitar presupuesto**)
+See existing quotes: https://www.helloprint.com/es-es/mi-cuenta/quotes
+
+A quote is for custom sizes, large volumes or products that are not on the website. On the quote form the customer describes what they are looking for, can add separate items, can attach up to 5 files (photos, PDF, DOCX or TXT, max 10 MB each) and fills in their details. Our team replies within 24 hours.
+
+In **Presupuestos** the customer sees every quote they requested, its status (for example quote ready, in your cart, accepted, expired) and the PDF."
+"Complaints page (Reclamaciones) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/complaints
+
+**Reclamaciones** shows every problem the customer reported about an order and where it stands, for example whether we need something from them, it is in progress, or it is resolved. The customer can open a case to see the latest status and our reply.
+
+To report a new problem, the customer can tell us in the chat or by email, with the order number and photos of the problem."
+"Vouchers page (Vales) and using a discount code – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/vouchers
+
+**Vales** shows the customer's personal discount codes (for example from us or after a complaint), with what they give, until when they are valid and whether they are available, used or expired.
+
+To use a code: open the cart (https://www.helloprint.com/es-es/cart) and enter it under **Añadir código de descuento**."
+"Personal details page (Mis datos) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/personal-details
+
+In **Mis datos** the customer can change:
+- name and phone number (button **Editar**)
+- email address: this is where order updates and sign-in codes are sent
+- company name and VAT number that appear on invoices
+- **Preferencias de comunicación**: for example **Correos promocionales** (newsletter and offers). Order emails are always sent, whatever the customer chooses.
+
+Changes take effect immediately."
+"Addresses page (Direcciones) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/mi-cuenta/addresses
+
+**Direcciones** holds the customer's delivery and billing addresses. The checkout uses the same address book. Here the customer can set a default address, edit or delete one, or add one with **Añadir nueva dirección**.
+
+At the checkout the customer can still choose a different address for one order.
+
+This page does not change the address of an order that is already placed. For that, open the order in **Pedidos** and use **Cambiar dirección de entrega**."
+"Signing in (Iniciar sesión): login code, no password – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/login
+
+The website uses sign-in codes instead of passwords:
+1. The customer enters their email address and clicks **Continuar**.
+2. We email a 6-digit code. The customer enters it to sign in.
+3. No code received? Check the spam folder or click **Enviar un código nuevo**. Wrong email address? Click **Cambiar correo electrónico**.
+
+If no account exists yet for that email address, the same steps create one.
+
+The customer can also sign in with Google, Microsoft, LinkedIn or Facebook (for example **Continuar con Google**).
+
+There is no password to reset."
+"Order link for guest orders (no account or not signed in) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Link: https://www.helloprint.com/es-es/orders/request-link
+
+Customers who ordered without signing in can open their order through the link in their order confirmation email. If that link no longer works, they can request a new one on this page: enter the order number (it is in the order confirmation email) and the email address used for the order, then click **Enviarme un enlace nuevo**. If the details match an order, a new link is emailed.
+
+To see guest orders in the account later, the customer signs in with the same email address and adds them from the **Pedidos** page."
+"Cart and checkout – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Cart: https://www.helloprint.com/es-es/cart
+
+1. In the cart the customer checks the products, can add a discount code under **Añadir código de descuento** and clicks **Ir a pagar**.
+2. The checkout asks for the customer's details, the billing address and the delivery address.
+3. On the payment step the customer chooses one of the payment methods shown, for example **Pagar ahora**, **Pago por enlace** (pay later through an emailed link, the order goes into production only after payment) or **Pago contra factura** (only for eligible business accounts).
+
+A design can be added before checkout (for example with **Subir y previsualizar** on the product page, where available) or later: a product can be in the cart with **Subir después de finalizar la compra**, and the file is then uploaded from the order in **Pedidos**."
+"Help centre, contact and search (Centro de ayuda) – Helloprint Spain (es-es)","Website navigation es-es – Anna-only (from HelloPrintV4)","Help centre: https://www.helloprint.com/es-es/centro-de-ayuda
+Contact page: https://www.helloprint.com/es-es/centro-de-ayuda/contacto (**Pregunta a nuestros expertos en impresión**: chat or email)
+
+The help centre has articles about ordering, design, payment, delivery and more. On the contact page the customer can start a chat or send an email.
+
+To find a product, the customer can use **Buscar** at the top of every page."
