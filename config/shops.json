@@ -353,10 +353,14 @@
     "enabled": true,
     "locales": [
      "fr-BE",
-     "fr-FR"
+     "fr-FR",
+     "fr"
     ],
-    "url": "cs",
-    "link_vars": {}
+    "path": "centre-d-aide",
+    "link_vars": {
+     "my_account_url": "https://www.helloprint.com/fr-be/mon-compte",
+     "order_page": "https://www.helloprint.com/fr-be/mon-compte/commandes"
+    }
    }
   },
   {
