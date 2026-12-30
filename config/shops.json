@@ -424,10 +424,14 @@
    "helpcentre": {
     "enabled": true,
     "locales": [
-     "fr-FR"
+     "fr-FR",
+     "fr"
     ],
-    "url": "cs",
-    "link_vars": {}
+    "path": "centre-d-aide",
+    "link_vars": {
+     "my_account_url": "https://www.helloprint.com/fr-fr/mon-compte",
+     "order_page": "https://www.helloprint.com/fr-fr/mon-compte/commandes"
+    }
    }
   },
   {
@@ -494,10 +498,14 @@
    "helpcentre": {
     "enabled": true,
     "locales": [
-     "de-DE"
+     "de-DE",
+     "de"
     ],
-    "url": "cs",
-    "link_vars": {}
+    "path": "hilfecenter",
+    "link_vars": {
+     "my_account_url": "https://www.helloprint.com/de-de/mein-konto",
+     "order_page": "https://www.helloprint.com/de-de/mein-konto/orders"
+    }
    }
   },
   {
