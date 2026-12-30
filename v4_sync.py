@@ -7,7 +7,7 @@ Run by .github/workflows/v4-sync.yml. Steps:
   3. ask Claude to update the CSV: only what the code shows has changed, same style, exact button texts
   4. write the CSV + a change summary; the workflow turns that into a pull request for Q to approve
 
-Needs env: ANTHROPIC_API_KEY, V4_DIR (path to the V4 checkout). Optional: ANTHROPIC_MODEL.
+Needs env: OPENROUTER_API_KEY, V4_DIR (path to the V4 checkout). Optional: OPENROUTER_MODEL.
 """
 import csv, glob, hashlib, io, json, os, re, sys
 import requests
@@ -17,7 +17,7 @@ CSV_PATH = os.path.join(ROOT, "knowledge", "upload-and-see.csv")
 STATE_PATH = os.path.join(ROOT, "knowledge", ".v4-sync-state.json")
 SUMMARY_PATH = os.path.join(ROOT, "v4-sync-summary.md")
 V4 = os.environ.get("V4_DIR", "v4")
-MODEL = os.environ.get("ANTHROPIC_MODEL") or "claude-sonnet-4-5"
+MODEL = os.environ.get("OPENROUTER_MODEL") or "anthropic/claude-sonnet-4.5"
 LOCALES = ["en-ie", "es-es", "de-de", "it-it", "fr-fr", "nl-nl"]  # V4 shops + NL button names already in the CSV
 CODE_RE = re.compile(r"(upload.?and.?see|upload-see|studio|design-sheet|drawer-studio|preflight|file-check)", re.I)
 KEY_RE = re.compile(r"(upload|preview|studio|uas|design|artwork|preflight|bleed|basket|template)", re.I)
@@ -113,12 +113,16 @@ Answer in exactly two parts:
 === SOURCE CODE ===
 {code}
 """
-    r = requests.post("https://api.anthropic.com/v1/messages", timeout=600, headers={
-        "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"},
+    r = requests.post("https://openrouter.ai/api/v1/chat/completions", timeout=900, headers={
+        "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}", "Content-Type": "application/json",
+        "HTTP-Referer": "https://github.com/quintenbauwens-a11y/anna-knowledge", "X-Title": "anna-knowledge v4-sync"},
         json={"model": MODEL, "max_tokens": 32000, "messages": [{"role": "user", "content": prompt}]})
     if r.status_code != 200:
-        sys.exit(f"Claude API error {r.status_code}: {r.text[:500]}")
-    text = "".join(b.get("text", "") for b in r.json().get("content", []))
+        sys.exit(f"OpenRouter error {r.status_code}: {r.text[:500]}")
+    data = r.json()
+    if "error" in data:
+        sys.exit(f"OpenRouter error: {str(data['error'])[:500]}")
+    text = (data.get("choices") or [{}])[0].get("message", {}).get("content") or ""
     summary = (re.search(r"<summary>(.*?)</summary>", text, re.S) or [None, "(geen samenvatting)"])[1].strip()
     new_csv = (re.search(r"<csv>(.*?)</csv>", text, re.S) or [None, ""])[1].strip()
 
