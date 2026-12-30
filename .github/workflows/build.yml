@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}      # "Run workflow" button in the Actions tab
   push:
     branches: [main]
-    paths: ["build.py", "products.py", "config/**", ".github/workflows/build.yml"]
+    paths: ["build.py", "products.py", "helpcentre.py", "guides.py", "config/**", "knowledge/**", ".github/workflows/build.yml"]
 
 permissions:
   contents: write   # to save a snapshot of the generated pages (history of what Anna knew)
