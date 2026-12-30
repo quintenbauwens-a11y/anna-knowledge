@@ -30,6 +30,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             astro/src/i18n/*.json
+            astro/src/pages/**
             **/*upload-and-see*
             **/*UploadAndSee*
             **/*studio*
@@ -64,8 +65,8 @@ jobs:
         uses: peter-evans/create-pull-request@v6
         with:
           branch: v4-sync/upload-and-see
-          commit-message: "Upload & See knowledge: weekly sync with HelloPrintV4"
-          title: "Upload & See kennis bijgewerkt vanuit HelloPrintV4"
+          commit-message: "Upload & See + ONE guidance: weekly sync with HelloPrintV4"
+          title: "Anna-kennis (Upload & See / ONE guidance) bijgewerkt vanuit HelloPrintV4"
           body: |
             ${{ steps.summary.outputs.text }}
 
@@ -73,5 +74,6 @@ jobs:
             Niet akkoord? Sluit de pull request; er verandert dan niets.
           add-paths: |
             knowledge/upload-and-see.csv
+            knowledge/one-guidance-*.csv
             knowledge/.v4-sync-state.json
           delete-branch: true
