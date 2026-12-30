@@ -1,0 +1,77 @@
+name: Sync Upload & See knowledge with HelloPrintV4
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"     # every Monday morning
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Check even if V4 did not change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the Upload & See code and website texts from HelloPrintV4
+        uses: actions/checkout@v4
+        with:
+          repository: Helloprint/HelloPrintV4
+          token: ${{ secrets.V4_REPO_TOKEN }}
+          path: v4
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            astro/src/i18n/*.json
+            **/*upload-and-see*
+            **/*UploadAndSee*
+            **/*studio*
+            **/*Studio*
+            **/*design-sheet*
+            **/*preflight*
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Update the knowledge base with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          V4_DIR: v4
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: python v4_sync.py
+
+      - name: Read the change summary
+        id: summary
+        run: |
+          if [ -f v4-sync-summary.md ]; then
+            { echo 'text<<EOF'; cat v4-sync-summary.md; echo 'EOF'; } >> "$GITHUB_OUTPUT"
+            rm v4-sync-summary.md
+          fi
+          rm -rf v4
+
+      - name: Open a proposal (pull request) for Q
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: v4-sync/upload-and-see
+          commit-message: "Upload & See knowledge: weekly sync with HelloPrintV4"
+          title: "Upload & See kennis bijgewerkt vanuit HelloPrintV4"
+          body: |
+            ${{ steps.summary.outputs.text }}
+
+            Klik op **Files changed** om de wijzigingen te zien, en op **Merge pull request** om ze live te zetten.
+            Niet akkoord? Sluit de pull request; er verandert dan niets.
+          add-paths: |
+            knowledge/upload-and-see.csv
+            knowledge/.v4-sync-state.json
+          delete-branch: true
