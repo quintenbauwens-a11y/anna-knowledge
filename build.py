@@ -753,6 +753,14 @@ def main():
             except Exception as ex:  # small enough to keep in snapshot/: fall back to the previous version
                 keep_previous("help", shop["id"], a.out, report, ex)
 
+    # manually written guides (knowledge/*.csv), e.g. Upload & preview
+    import guides as GD
+    guide_rows, guide_problems = [], []
+    try:
+        guide_rows, guide_problems = GD.build_guides(ROOT, a.out, a.site_url, today)
+    except Exception as ex:  # never let the guides stop the build
+        guide_problems.append(("guides", f"{type(ex).__name__}: {ex}"))
+
     # index + report
     e = html.escape
     rep = [f"<!doctype html><html><head><meta charset='utf-8'><meta name='robots' content='noindex'><title>Build report</title></head><body>",
@@ -774,6 +782,8 @@ def main():
         rep.append("</ul>")
     if report.help:
         rep.append("<h2>Help centre</h2><p>Edit <code>config/helpcentre.json</code> to change what is left out.</p>" + HC.report_html(report))
+    rep.append("<h2>Guides (knowledge/*.csv)</h2><ul>" + "".join(f"<li>{e(nm)}: {n} pages – <a href='{e(u)}'>{e(u)}</a></li>" for nm, n, u in guide_rows)
+               + "".join(f"<li>[{e(nm)}] {e(m)}</li>" for nm, m in guide_problems) + "</ul>")
     if report.product_errors:
         rep.append(f"<h2>Products skipped because of an error ({len(report.product_errors)})</h2><ul>")
         rep += [f"<li>[{e(s_)}] {e(sl)} (entry {e(i)}): {e(m[:300])}</li>" for s_, i, sl, m in report.product_errors[:300]]
@@ -793,6 +803,7 @@ def main():
                  + "".join(f"<li>{e(s['name'])} – categories: {n} pages – sitemap: <a href='{e(u)}'>{e(u)}</a></li>" for s, n, u in index_rows)
                  + "".join(f"<li>{e(s['name'])} – <strong>products</strong>: {n} pages – sitemap: <a href='{e(u)}'>{e(u)}</a></li>" for s, n, u in product_rows)
                  + "".join(f"<li>{e(s['name'])} – <strong>help centre</strong>: {n} pages – sitemap: <a href='{e(u)}'>{e(u)}</a></li>" for s, n, u in help_rows)
+                 + "".join(f"<li><strong>guide</strong> {e(nm)}: {n} pages – sitemap: <a href='{e(u)}'>{e(u)}</a></li>" for nm, n, u in guide_rows)
                  + "</ul></body></html>")
     if product_failed:
         print(f"Product build failed for {', '.join(product_failed)} – stopping so the previous site stays online.")
